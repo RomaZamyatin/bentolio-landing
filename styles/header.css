@@ -1,0 +1,40 @@
+.header__inner {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--primary);
+    border-radius: 20px;
+    padding: 42px 24px;
+}
+
+.header__logo {
+
+}
+.header__logo-link {
+    font-weight: 100;
+    font-style: italic;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+.header__logo-span {
+    font-weight: 500;
+    font-style: normal;
+}
+.header__menu {
+   
+}
+.header__menu-list {
+    display: flex;
+    flex-direction: row;
+    font-weight: 300;
+    font-size: 16px;
+    text-transform: uppercase;
+    justify-content: space-between;
+    gap:48px;
+    width: 100%;
+}
+.header__menu-item {
+}
+.header__link {
+}
